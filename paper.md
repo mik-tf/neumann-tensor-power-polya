@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35P20, 47A75 (secondary).
 
-*Version 1.0, 2026-12-26. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-26. DOI: [10.5281/zenodo.25666576](https://doi.org/10.5281/zenodo.25666576). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -596,7 +596,7 @@ Theorem \ref{thm:main} addresses Neumann eigenvalues of Cartesian powers $\Omega
 
 # Code and data {#sec.code}
 
-This archive holds the Lean 4 project (`lean/`), scripts (`code/`), archived outputs (`lean_build.txt` in `results/`), figures (`figures/`), and an intro (`intro/`). Scripts use Python 3 (NumPy, SciPy, mpmath, Matplotlib): `make check` runs checks, `make figures` plots figures, `make pdf` builds PDFs, and `make lean` builds Lean (`elan`). The code and data are archived at https://github.com/mik-tf/neumann-tensor-power-polya; the archived DOI is added in version 1.0.1.
+This archive holds the Lean 4 project (`lean/`), scripts (`code/`), archived outputs (`lean_build.txt` in `results/`), figures (`figures/`), and an intro (`intro/`). Scripts use Python 3 (NumPy, SciPy, mpmath, Matplotlib): `make check` runs checks, `make figures` plots figures, `make pdf` builds PDFs, and `make lean` builds Lean (`elan`). The code and data are archived at https://github.com/mik-tf/neumann-tensor-power-polya (DOI: 10.5281/zenodo.25666576).
 
 # Use of AI {#sec.ai .unnumbered}
 

@@ -25,7 +25,7 @@ header_title: "Free edges and many copies"
 
 **Keywords.** Pólya's conjecture; Neumann eigenvalues; free-edge vibrations; Weyl's law; product domains.
 
-*Version 1.0, 2026-12-26. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-26. DOI: [10.5281/zenodo.25666576](https://doi.org/10.5281/zenodo.25666576). This text is licensed under CC BY 4.0.*
 
 # Free edges versus clamped edges {#sec.edges}
 

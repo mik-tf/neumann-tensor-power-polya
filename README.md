@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-26. (DOI to be added)
+Version 1.0.1, 2026-12-26. (DOI: [10.5281/zenodo.25666576](https://doi.org/10.5281/zenodo.25666576))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25666576.svg)](https://doi.org/10.5281/zenodo.25666576)
 
 Pólya conjectured that the number of Neumann eigenvalues of a bounded domain up to an energy is never smaller than the Weyl term. This research paper proves the strict inequality for all sufficiently high Cartesian powers of every bounded smooth domain of dimension at least two, with no billiard, symmetry, or tiling hypotheses.
 
@@ -40,7 +42,7 @@ The Lean 4 project (`lean/`) builds cleanly (`lake build`, 18,264 jobs, exit 0) 
 
 ## Cite as
 
-Michaël Perreault, *Unconditional Neumann Tensor-Power Pólya Inequalities for Smooth Domains*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Unconditional Neumann Tensor-Power Pólya Inequalities for Smooth Domains*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
