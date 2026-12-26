@@ -1,0 +1,9 @@
+[PASS] check_telescoping: 1584 exact/50-digit cases verified
+[PASS] check_gamma_ratio_bounds: 312 cases; min(ratio/lo)=1.000075, max(ratio/hi)=0.999925 (extrema over k > 0; k = 0 gives exact ratio 1)
+[PASS] check_truncated_binomials: 72 half-binom cases (min ratio=1.000000), 130 Markov cases (min rel margin=0.000000e+00)
+[PASS] check_exact_cube_powers (d=2, caps=(400, 200, 100)): 144 power/order/energy tests; min Kroger=1.281506, empirical c_N_grid=0.936124, min(R/lo_binom)=1.024995, min(R/lo_shift)=1.036809, max(R/hi_master)=0.757541
+[PASS] check_exact_cube_powers (d=3, caps=(180, 90, 60)): 144 power/order/energy tests; min Kroger=1.789596, empirical c_N_grid=1.500000, min(R/lo_binom)=1.078995, min(R/lo_shift)=1.212353, max(R/hi_master)=0.686855
+[PASS] check_regime_A1: 295 (d, n) pairs (sampled d in {2,3,4,5,7,10,15,20}, n up to 1e6); min analytic N/W ratio=1.095023 (> 1)
+[PASS] check_regime_A2: 56 envelope cases (sampled d in {2,3,4,5,10,15,20}, n in {1e5, 1e6}); max(upper/lower)=0.000859 (< 0.01), min ln(N/W)=35.8587
+[PASS] check_regime_B_d2_half_order: D up to 1e7, q(D) in [1.193243, 1.315489] (< 1.5); max exact AM-GM ratio on [0,1]^2 and [0,1]^4 = 0.964062
+ALL CHECKS PASSED: verify_riesz_and_regimes.py (7/7)

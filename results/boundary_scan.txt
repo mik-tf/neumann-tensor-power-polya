@@ -1,0 +1,23 @@
+Boundary-hypothesis scan for Theorem 1, Corollary 1, Corollary 2, and Lemmas 1-7 (Regimes A1, A2, B)
+[PASS] Lemma 7 q(D) (even D=2..1999998, 999999 cases): min=1.193242693252, max=1.315488918087 < 3*sqrt(e)/(2*sqrt(pi))=1.395287050654 < 1.5 (Lean bound=1.973233870438)
+[PASS] Lemma 7 AM-GM contact boundary D(1-x) in {0,1,2}: all nonnegative
+[PASS] Regimes A1 & B boundary (d=2): A1 999992 cases min n^2/(nd+2)=4.050000; B 999999 cases max eta=40.999969, max zeta/Z=0.333333
+[PASS] Regimes A1 & B boundary (d=3): A1 999992 cases min n^2/(nd+2)=2.793103; B 999999 cases max eta=40.999966, max zeta/Z=0.222764
+[PASS] Regimes A1 & B boundary (d=20): A1 999979 cases min n^2/(nd+2)=1.095023; B 999999 cases max eta=40.999960, max zeta/Z=0.000625
+[PASS] Regime coverage (c_*=1): 0 gaps across 4999995 tests; reversed_windows=1176, eligible_A2=977305
+[PASS] Regime coverage (c_*=1e-06): 0 gaps across 4999995 tests; reversed_windows=0, eligible_A2=0
+[PASS] Regime coverage (c_*=1e-60): 0 gaps across 4999995 tests; reversed_windows=0, eligible_A2=0
+[PASS] Regime coverage (c_*=1e-140): 0 gaps across 4999995 tests; reversed_windows=0, eligible_A2=0
+[PASS] Regime A2 envelope (d=2, X=40, 984001 cases): min_tail=0.756875, min_shift=0.606526, max_up_lo=0.001148, min_log_NW=33.324826
+[PASS] Regime A2 envelope (d=2, X=n/400, 984001 cases): min_tail=0.755371, min_shift=0.606526, max_up_lo=0.001148, min_log_NW=33.324826
+[PASS] Regime A2 envelope (d=3, X=40, 984001 cases): min_tail=0.756875, min_shift=0.606528, max_up_lo=0.001144, min_log_NW=33.324826
+[PASS] Regime A2 envelope (d=3, X=n/400, 984001 cases): min_tail=0.755371, min_shift=0.606528, max_up_lo=0.001144, min_log_NW=33.324826
+[PASS] Regime A2 envelope (d=20, X=40, 984001 cases): min_tail=0.756875, min_shift=0.606530, max_up_lo=0.001136, min_log_NW=33.324826
+[PASS] Regime A2 envelope (d=20, X=n/400, 984001 cases): min_tail=0.755371, min_shift=0.606530, max_up_lo=0.001136, min_log_NW=33.324826
+[PASS] Jointly feasible A2 scalar conditions (4*pi and 8*pi conventions, 27 endpoint/midpoint checks)
+[PASS] Disconnected components (r=1, powers m in {2,3,9}): 42 cases, min ln(N/W)=1.111738
+[PASS] Disconnected components (r=2, powers m in {2,3,9}): 42 cases, min ln(N/W)=1.111738
+[PASS] Disconnected components (r=7, powers m in {2,3,9}): 42 cases, min ln(N/W)=1.111738
+[PASS] Regime A2 X=40 endpoint: exp(38.4)/160=2.970217e+14, 4*exp(-6.3)=0.007345
+[PASS] Strict Regime B threshold: 12 exact rational comparisons passed
+ALL BOUNDARY-HYPOTHESIS CHECKS PASSED: verify_boundary_scan.py

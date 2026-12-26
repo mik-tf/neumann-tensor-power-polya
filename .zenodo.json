@@ -1,0 +1,31 @@
+{
+  "title": "Unconditional Neumann Tensor-Power Pólya Inequalities for Smooth Domains",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/neumann-tensor-power-polya",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Let Omega in R^d, d &gt;= 2, be a bounded nonempty open set with Lipschitz boundary whose Neumann eigenvalue counting function falls below the Weyl term by at most C tau^((d-1)/2) for all tau &gt;= 0. Combining this one-sided Weyl remainder hypothesis with the two-term Neumann Riesz-mean asymptotic of Frank and Larson (2025), we prove that there exists an integer n_0(Omega) such that, for every n &gt;= n_0(Omega), the Cartesian power Omega^n in R^(nd) satisfies the strict Neumann Polya inequality N_N(Omega^n; Lambda) &gt; W(Omega^n; Lambda) at every energy Lambda &gt;= 0. For every bounded nonempty open set Omega in R^d (d &gt;= 2) with C^infty boundary, the Weyl remainder hypothesis is a theorem of Seeley, Ivrii, and Pham The Lai, so the conclusion is unconditional for smooth domains with no billiard, symmetry, or tiling hypotheses; it covers in particular every triaxial ellipsoid in R^3. By Laptev's product slicing and Kroger's inequality at order nd/2 &gt;= 1, the mixed product Omega^n x U then satisfies the strict Neumann Polya inequality for every bounded nonempty open set U in R^m (m &gt;= 1) with discrete Neumann spectrum. Unlike the Dirichlet case, naive Markov comparison loses a factor of order 1/n across an intermediate logarithmic energy window; we close this window by an energy-adaptive two-point Markov inequality driven by two-sided epsilon-tight multinomial Riesz bounds, and we treat the high-energy planar remainder (d = 2) by a self-contained elementary AM-GM comparison coupled with the first-order upper bound. The threshold n_0(Omega) is existential and is not computed numerically for any domain. The algebraic and lifting parts of the argument are formalised in Lean 4 on Mathlib v4.36.0, with the analytic and spectral inputs packaged as structure hypotheses.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Polya conjecture",
+    "Neumann Laplacian",
+    "Weyl law",
+    "Riesz means",
+    "Kroger inequality",
+    "product domains"
+  ],
+  "language": "eng"
+}
